@@ -1,0 +1,495 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000011 /* Fonts in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014 /* Fonts */; };
+		B00000000000000000000001 /* DearGormintApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000001 /* DearGormintApp.swift */; };
+		B00000000000000000000002 /* RideModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000002 /* RideModels.swift */; };
+		B00000000000000000000003 /* ImpactDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000003 /* ImpactDetector.swift */; };
+		B00000000000000000000004 /* MotionRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000004 /* MotionRecorder.swift */; };
+		B00000000000000000000005 /* LocationRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000005 /* LocationRecorder.swift */; };
+		B00000000000000000000006 /* RideDataWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000006 /* RideDataWriter.swift */; };
+		B00000000000000000000007 /* RideStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000007 /* RideStore.swift */; };
+		B00000000000000000000008 /* RideSessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000008 /* RideSessionController.swift */; };
+		B00000000000000000000009 /* UIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000009 /* UIComponents.swift */; };
+		B0000000000000000000000A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000A /* HomeView.swift */; };
+		B0000000000000000000000B /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000B /* RecordingView.swift */; };
+		B0000000000000000000000C /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000C /* HistoryView.swift */; };
+		B0000000000000000000000D /* RideDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000D /* RideDetailView.swift */; };
+		B0000000000000000000000E /* ImpactDetectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000F /* ImpactDetectorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C00000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = P00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T00000000000000000000001;
+			remoteInfo = DearGormint;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000014 /* Fonts */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Fonts; sourceTree = "<group>"; };
+		A00000000000000000000001 /* DearGormintApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DearGormintApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000002 /* RideModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideModels.swift; sourceTree = "<group>"; };
+		A00000000000000000000003 /* ImpactDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpactDetector.swift; sourceTree = "<group>"; };
+		A00000000000000000000004 /* MotionRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionRecorder.swift; sourceTree = "<group>"; };
+		A00000000000000000000005 /* LocationRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationRecorder.swift; sourceTree = "<group>"; };
+		A00000000000000000000006 /* RideDataWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideDataWriter.swift; sourceTree = "<group>"; };
+		A00000000000000000000007 /* RideStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideStore.swift; sourceTree = "<group>"; };
+		A00000000000000000000008 /* RideSessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSessionController.swift; sourceTree = "<group>"; };
+		A00000000000000000000009 /* UIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIComponents.swift; sourceTree = "<group>"; };
+		A0000000000000000000000A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A0000000000000000000000B /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		A0000000000000000000000C /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		A0000000000000000000000D /* RideDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideDetailView.swift; sourceTree = "<group>"; };
+		A0000000000000000000000E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A0000000000000000000000F /* ImpactDetectorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpactDetectorTests.swift; sourceTree = "<group>"; };
+		A00000000000000000000010 /* DearGormint.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DearGormint.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000011 /* DearGormintTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DearGormintTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F00000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F00000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000002 /* DearGormint */,
+				G0000000000000000000000B /* DearGormintTests */,
+				G0000000000000000000000C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000000000000000000002 /* DearGormint */ = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000003 /* App */,
+				G00000000000000000000004 /* Models */,
+				G00000000000000000000005 /* Detection */,
+				G00000000000000000000006 /* Services */,
+				G00000000000000000000007 /* Features */,
+				G0000000000000000000000A /* Shared */,
+				A0000000000000000000000E /* Info.plist */,
+				A00000000000000000000014 /* Fonts */,
+			);
+			path = DearGormint;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000001 /* DearGormintApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000002 /* RideModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000005 /* Detection */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000003 /* ImpactDetector.swift */,
+			);
+			path = Detection;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000004 /* MotionRecorder.swift */,
+				A00000000000000000000005 /* LocationRecorder.swift */,
+				A00000000000000000000006 /* RideDataWriter.swift */,
+				A00000000000000000000007 /* RideStore.swift */,
+				A00000000000000000000008 /* RideSessionController.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000007 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000008 /* Home */,
+				G00000000000000000000009 /* Recording */,
+				G0000000000000000000000D /* History */,
+				G0000000000000000000000E /* RideDetail */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000008 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000000A /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000009 /* Recording */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000000B /* RecordingView.swift */,
+			);
+			path = Recording;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000000A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000009 /* UIComponents.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000000B /* DearGormintTests */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000000F /* ImpactDetectorTests.swift */,
+			);
+			path = DearGormintTests;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000000C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000010 /* DearGormint.app */,
+				A00000000000000000000011 /* DearGormintTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000000D /* History */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000000C /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000000E /* RideDetail */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000000D /* RideDetailView.swift */,
+			);
+			path = RideDetail;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000000000000000000001 /* DearGormint */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L00000000000000000000002 /* Build configuration list for PBXNativeTarget "DearGormint" */;
+			buildPhases = (
+				S00000000000000000000001 /* Sources */,
+				F00000000000000000000001 /* Frameworks */,
+				R00000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DearGormint;
+			productName = DearGormint;
+			productReference = A00000000000000000000010 /* DearGormint.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T00000000000000000000002 /* DearGormintTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L00000000000000000000003 /* Build configuration list for PBXNativeTarget "DearGormintTests" */;
+			buildPhases = (
+				S00000000000000000000002 /* Sources */,
+				F00000000000000000000002 /* Frameworks */,
+				R00000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D00000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = DearGormintTests;
+			productName = DearGormintTests;
+			productReference = A00000000000000000000011 /* DearGormintTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					T00000000000000000000001 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					T00000000000000000000002 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = T00000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = L00000000000000000000001 /* Build configuration list for PBXProject "DearGormint" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G00000000000000000000001;
+			productRefGroup = G0000000000000000000000C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00000000000000000000001 /* DearGormint */,
+				T00000000000000000000002 /* DearGormintTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R00000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000011 /* Fonts in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		R00000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S00000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000001 /* DearGormintApp.swift in Sources */,
+				B00000000000000000000002 /* RideModels.swift in Sources */,
+				B00000000000000000000003 /* ImpactDetector.swift in Sources */,
+				B00000000000000000000004 /* MotionRecorder.swift in Sources */,
+				B00000000000000000000005 /* LocationRecorder.swift in Sources */,
+				B00000000000000000000006 /* RideDataWriter.swift in Sources */,
+				B00000000000000000000007 /* RideStore.swift in Sources */,
+				B00000000000000000000008 /* RideSessionController.swift in Sources */,
+				B00000000000000000000009 /* UIComponents.swift in Sources */,
+				B0000000000000000000000A /* HomeView.swift in Sources */,
+				B0000000000000000000000B /* RecordingView.swift in Sources */,
+				B0000000000000000000000C /* HistoryView.swift in Sources */,
+				B0000000000000000000000D /* RideDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S00000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0000000000000000000000E /* ImpactDetectorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D00000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T00000000000000000000001 /* DearGormint */;
+			targetProxy = C00000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		X00000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		X00000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		X00000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 887CY6573S;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DearGormint/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pankajtanwar.khadda;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		X00000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 887CY6573S;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DearGormint/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pankajtanwar.khadda;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		X00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pankajtanwar.deargormintTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DearGormint.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DearGormint";
+			};
+			name = Debug;
+		};
+		X00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pankajtanwar.deargormintTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DearGormint.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DearGormint";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		L00000000000000000000001 /* Build configuration list for PBXProject "DearGormint" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X00000000000000000000001 /* Debug */,
+				X00000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L00000000000000000000002 /* Build configuration list for PBXNativeTarget "DearGormint" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X00000000000000000000003 /* Debug */,
+				X00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L00000000000000000000003 /* Build configuration list for PBXNativeTarget "DearGormintTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X00000000000000000000005 /* Debug */,
+				X00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P00000000000000000000001 /* Project object */;
+}

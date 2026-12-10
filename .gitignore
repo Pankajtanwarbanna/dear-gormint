@@ -4,6 +4,10 @@
 
 ## User settings
 xcuserdata/
+.DS_Store
+*.xcuserstate
+/work/
+/outputs/
 
 ## Obj-C/Swift specific
 *.hmap
